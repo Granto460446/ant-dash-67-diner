@@ -5,7 +5,6 @@
 .topline{position:absolute;z-index:8;top:max(23px,env(safe-area-inset-top));left:clamp(17px,4.2vw,75px);right:clamp(17px,4.2vw,75px);display:flex;justify-content:space-between;align-items:center;pointer-events:none}.brand,.tools{display:flex;align-items:center;gap:10px}.brand{font-size:21px;font-weight:1000;font-style:italic;letter-spacing:.012em;text-shadow:2px 2px 0 #26172c}.brand-sub{font-size:13px;vertical-align:middle;margin-left:10px;padding-left:10px;border-left:1px solid #fff7}.bolt{display:inline-block;width:20px;height:31px;background:var(--lime);clip-path:polygon(38% 0,100% 0,66% 38%,94% 38%,4% 100%,34% 52%,5% 52%)}.tools{pointer-events:auto}.circle{display:grid;place-items:center;height:39px;width:39px;border-radius:50%;border:1.5px solid #fff6;background:#1b1422c9;color:var(--cream)}.circle:hover{background:#473141}.circle svg{width:20px;height:20px}.pause-mark{width:12px;height:14px;border-left:4px solid;border-right:4px solid}
 .home{position:absolute;z-index:3;inset:0;pointer-events:none;display:flex;align-items:center;padding:0 clamp(21px,7.5vw,130px);background:linear-gradient(90deg,#1d1522cc 0,#21182786 31%,transparent 60%)}.home-copy{pointer-events:auto;position:relative;margin-top:1vh}.genre,.ticket-kicker,#modal-kicker{font-weight:950;font-size:14px;letter-spacing:.10em;display:inline-block}.genre{background:#ec7655;color:#221523;padding:5px 12px;transform:rotate(-4deg) skewX(-8deg);outline:2px solid #241326;box-shadow:3px 3px #221321}.home h1{margin:12px 0 17px;line-height:1.05;font-weight:1000;letter-spacing:-.085em;transform:skewX(-9deg) rotate(-3deg);transform-origin:left center;font-size:clamp(64px,min(8.7vw,13.5vh),145px);filter:drop-shadow(4px 5px 0 #281622)}.home h1 span,.home h1 strong{display:block;-webkit-text-stroke:clamp(.5px,.14vw,2px) #231624;paint-order:stroke fill;text-shadow:2px 3px 0 #261622,3px 5px 0 #261622}.home h1 span{color:var(--cream)}.home h1 strong{color:var(--lime);font-weight:1000}.lead{font-size:clamp(15px,1.3vw,21px);font-weight:650;line-height:1.65;color:#fff0d5;margin:0 0 24px;text-shadow:1px 2px 2px #271726}
 .menu-actions,#modal-actions{display:flex;gap:14px;flex-wrap:wrap;align-items:center}.primary,.secondary{display:inline-flex;align-items:center;justify-content:center;gap:12px;font-weight:950;font-size:18px;min-height:48px;padding:10px 25px;transform:skewX(-6deg);border:2px solid #201521;border-radius:3px;box-shadow:4px 4px 0 #120d18}.primary{background:var(--lime);color:#1e2415}.secondary{color:var(--cream);background:#332337;border-color:#c9b6ae99}.primary:hover,.secondary:hover{filter:brightness(1.12);translate:0 -2px}.primary:active,.secondary:active{translate:2px 2px}.play-mark{border-left:12px solid currentColor;border-top:7px solid transparent;border-bottom:7px solid transparent}.record{position:absolute;right:clamp(18px,4.3vw,76px);bottom:27px;display:flex;align-items:baseline;gap:8px;text-shadow:1px 2px 2px #161018;font-weight:750;font-size:14px}.record strong{font:900 28px/1 ui-monospace,monospace;color:var(--lime)}
-#help-strip{position:absolute;bottom:max(24px,env(safe-area-inset-bottom));left:clamp(17px,4.2vw,75px);font-size:14px;z-index:4;color:#ffefd7cf;pointer-events:none;font-weight:650;text-shadow:1px 1px 2px #170c19}.mobile-hint{display:none}kbd{border:1px solid #f1dbc576;background:#21162399;border-radius:3px;color:#fff1d8;font:700 12px/1 monospace;display:inline-block;min-width:21px;text-align:center;padding:4px}
 #hud{position:absolute;z-index:4;top:82px;left:clamp(17px,4.2vw,75px);text-shadow:2px 2px 0 #1c111b;pointer-events:none}.odometer{display:flex;align-items:baseline;gap:8px}.odometer strong{font:italic 950 clamp(37px,5vw,66px)/1 "Arial Black",system-ui,sans-serif;font-variant-numeric:tabular-nums}.odometer span,.chase{font-size:14px;font-weight:800}.chase{display:flex;align-items:center;gap:9px;margin-top:7px}.chase div{display:flex;gap:4px}.chase i{width:17px;height:9px;border-radius:2px;transform:skewX(-13deg);background:var(--lime);border:1px solid #261a27}.chase i.spent{background:#514851}
 #prompt{position:absolute;z-index:4;left:50%;top:21%;transform:translateX(-50%) rotate(-2deg);max-width:93vw;padding:8px 17px;color:#201723;background:var(--cream);box-shadow:3px 4px 0 #211524;border:2px solid #2a1b26;font-size:clamp(15px,2.1vw,27px);font-weight:1000;text-align:center;white-space:nowrap;pointer-events:none}.touch-actions{position:absolute;right:18px;bottom:max(22px,env(safe-area-inset-bottom));display:flex;gap:12px;z-index:5}.touch-actions button{min-width:59px;height:48px;padding:0 10px;background:#271b2ac9;border:1px solid #f7e2bb92;border-radius:7px;font-weight:900;font-size:20px}.touch-actions span{font-size:14px}
 #modal{position:absolute;z-index:10;inset:0;display:grid;place-items:center;background:#19121fc9;backdrop-filter:blur(5px)}.dialog{background:#fff0d2;color:#291d28;width:min(440px,90vw);padding:29px;border:3px solid #261725;border-radius:4px;box-shadow:8px 9px #a74442;max-height:88vh;overflow:auto}.dialog h2,.menu-card h2{font-weight:1000;letter-spacing:-.055em;line-height:1.12;margin:8px 0 17px}.dialog h2{font-size:38px}.dialog p{font-size:16px;line-height:1.65;margin:10px 0}.dialog .secondary{border-color:#251725}.dialog #modal-actions{margin-top:22px}.dialog strong{font-variant-numeric:tabular-nums}#modal-kicker{color:#8e3933}.instruction{display:flex;justify-content:space-between;gap:15px;border-bottom:1px solid #b1a498;padding:10px 0;font-size:15px}.instruction b{font-size:16px}
@@ -47,10 +46,10 @@
 #food-status{margin:6px 2px 0;min-height:16px;color:#85352d;font-size:clamp(12px,.95vw,15px);font-weight:850;line-height:1.25;overflow-wrap:anywhere}
 body[data-state="dine"] .brand{display:none}body[data-state="dine"] .topline{justify-content:flex-end;align-items:flex-start}
 #loading{position:absolute;z-index:12;inset:40% 8% auto;text-align:center;color:var(--cream);font-size:18px}
-body[data-state="menu"] #pause,body[data-state="over"] #pause,body[data-state="loading"] #pause{display:none}body:not([data-state="menu"]):not([data-state="run"]) #help-strip{display:none}body:not([data-state="menu"]):not([data-state="loading"]) #poster{display:none}body[data-state="dine"] .brand{opacity:.8}
-@media(pointer:coarse),(max-width:650px){.desktop-hint{display:none}.mobile-hint{display:inline}.brand{font-size:17px}.brand-sub{font-size:12px}.topline{top:max(14px,env(safe-area-inset-top))}#hud{top:65px}.touch-actions{gap:7px}.circle{width:36px;height:36px}}
+body[data-state="menu"] #pause,body[data-state="over"] #pause,body[data-state="loading"] #pause{display:none}body:not([data-state="menu"]):not([data-state="loading"]) #poster{display:none}body[data-state="dine"] .brand{opacity:.8}
+@media(pointer:coarse),(max-width:650px){.brand{font-size:17px}.brand-sub{font-size:12px}.topline{top:max(14px,env(safe-area-inset-top))}#hud{top:65px}.touch-actions{gap:7px}.circle{width:36px;height:36px}}
 @media(max-aspect-ratio:4/5){.home{padding:0 22px;align-items:flex-end;padding-bottom:max(83px,12vh);background:linear-gradient(0deg,#19131fec 0%,#251928d9 18%,#301e3230 53%,transparent 70%)}.solar{width:min(102vw,65vh);top:8%;right:-20vw}.rays{mask-image:none}.home h1{font-size:clamp(58px,13vw,92px);margin:10px 0 13px;line-height:.99}.home h1 span{font-size:.75em}.lead{font-size:14px;line-height:1.45;margin-bottom:13px}.lead br{display:none}.menu-actions{gap:10px}.primary,.secondary{min-height:43px;font-size:16px;padding:8px 20px}.record{bottom:25px}.brand-sub{display:none}.menu-card{top:13%;padding:9px 12px}.menu-card h2{font-size:23px}.menu-card p{font-size:13px}.plate{width:clamp(67px,19vw,105px)}}
-@media(max-height:480px) and (min-aspect-ratio:1/1){.topline{top:8px}.home h1{font-size:45px;margin:6px 0}.lead{font-size:13px;margin-bottom:8px}.home-copy{margin-top:22px}.primary,.secondary{min-height:33px;font-size:14px;padding:5px 15px}.record,#help-strip{bottom:8px}.genre{font-size:12px}.menu-card{top:18%}.odometer strong{font-size:31px}#hud{top:49px}.touch-actions{bottom:8px}}
+@media(max-height:480px) and (min-aspect-ratio:1/1){.topline{top:8px}.home h1{font-size:45px;margin:6px 0}.lead{font-size:13px;margin-bottom:8px}.home-copy{margin-top:22px}.primary,.secondary{min-height:33px;font-size:14px;padding:5px 15px}.record{bottom:8px}.genre{font-size:12px}.menu-card{top:18%}.odometer strong{font-size:31px}#hud{top:49px}.touch-actions{bottom:8px}}
 @media(max-aspect-ratio:4/5){
   .order-ticket{left:max(7px,env(safe-area-inset-left));right:max(7px,env(safe-area-inset-right));top:max(7px,env(safe-area-inset-top));width:auto;padding:6px 6px 5px;border-radius:6px;box-shadow:2px 3px 0 #58352b80}
   .order-head{margin:0 0 5px;padding:0 91px 5px 4px;min-height:29px}.order-head h2{font-size:20px;letter-spacing:.01em}
@@ -188,12 +187,6 @@ body {
     font-size: clamp(10px, 2.85cqw, 14px);
   }
   .record strong { font-size: clamp(14px, 5.7cqw, 29px); }
-  #help-strip {
-    left: 4.2cqw;
-    bottom: max(2.55cqh, calc(env(safe-area-inset-bottom) + 5px));
-    font-size: clamp(10px, 2.9cqw, 14px);
-  }
-  #help-strip kbd { min-width: 0; padding: .65cqw; font-size: clamp(9px, 2.7cqw, 12px); }
   #hud { left: 4.2cqw; top: max(9.2cqh, calc(env(safe-area-inset-top) + 39px)); }
   .odometer { gap: 1.4cqw; }
   .odometer strong { font-size: clamp(26px, 10.7cqw, 59px); }
@@ -223,11 +216,6 @@ body {
   .instruction b { font-size: inherit; }
 }
 
-@media (pointer: fine) {
-  .desktop-hint { display: inline; }
-  .mobile-hint { display: none; }
-}
-
 .sr-only {
   position: absolute;
   width: 1px;
@@ -236,6 +224,22 @@ body {
   clip-path: inset(50%);
   white-space: nowrap;
 }
+
+body[data-state="help"] #game {touch-action:pan-y;}
+body[data-state="help"] .dialog {overscroll-behavior:contain;touch-action:pan-y;}
+.controls-table {
+  width:100%;border-collapse:collapse;table-layout:fixed;text-align:left;
+  font-size:clamp(13px,3.55cqw,16px);line-height:1.45;
+}
+.controls-table th,.controls-table td {padding:.43em .35em;border-bottom:1px solid #cdbda5;}
+.controls-table thead th {color:#59443d;border-bottom:2px solid #8d7466;}
+.controls-table th:first-child {width:27%;padding-left:0;}
+.controls-table td:last-child {padding-right:0;}
+.help-rule {border-bottom:1px solid #cdbda5;}
+.help-rule summary {padding:.65em 0;cursor:pointer;font-size:clamp(14px,3.8cqw,17px);font-weight:750;}
+.help-rule summary::marker {color:#80534b;}
+.help-rule summary:focus-visible {outline:2px solid #80534b;outline-offset:2px;}
+.dialog .help-rule p {margin:.1em 0 .75em;font-size:clamp(13px,3.55cqw,16px);line-height:1.6;}
 
 body[data-state="paused"] .topline { display: none; }
 #damage-edge {
@@ -340,7 +344,6 @@ body[data-state="defeat"] .brand { visibility: hidden; }
   .menu-actions { flex-wrap: nowrap; }
   .lead { font-size: 10px; }
   .record { bottom: 2.5cqh; }
-  #help-strip { display: none; }
   #hud { top: 11.0cqh; }
   #prompt { top: 25%; }
   .dialog { width: 92cqw; }
@@ -377,7 +380,6 @@ body[data-state="defeat"] .brand { visibility: hidden; }
 .menu-actions {gap:1.8cqw;}
 .menu-actions button {padding-inline:2.7cqw;}
 #touch-actions [data-act=left],#touch-actions [data-act=right] {min-width:clamp(34px,11cqw,56px);}
-body[data-state="run"] #help-strip {display:none;}
 #wet-control {position:absolute;z-index:4;pointer-events:none;bottom:max(4.2cqh,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:.65em;white-space:nowrap;background:#112d39ee;border:1px solid #86d4d7;border-radius:6px;padding:.48em .85em;color:#f3ffff;font-size:clamp(12px,3.55cqw,17px);font-weight:700;}
 #wet-control b {color:#9ef5e5;}
 #wet-radar {display:flex;gap:2px;}
@@ -591,6 +593,11 @@ body[data-state="dine"] #tutorial-skip {left:max(2cqw,env(safe-area-inset-left))
 
 #shop.practice-shop .shop-sheet {inset-block-start:27%;}
 #shop.practice-shop .shop-top {justify-content:flex-end;}
+#shop-try {
+  flex:none;margin-inline-start:auto;padding:.4em .75em;min-height:40px;
+  border:1px solid var(--shop-teal);border-radius:5px;background:var(--shop-teal);
+  color:#fff5d4;font:inherit;font-weight:800;
+}
 .practice-shop-actions {
   flex:none;
   display:flex;
@@ -687,7 +694,7 @@ body[data-state="dine"] #tutorial-skip {left:max(2cqw,env(safe-area-inset-left))
           <div class="shop-product-actions"><button type="button" id="shop-exchange" class="shop-buy" aria-label="用1颗时间宝石兑换91个紫薯">兑换 91 紫薯</button></div>
         </article>
       </div>
-      <div class="shop-kit"><span>下局补给</span><strong id="shop-purchase">每种限购一份</strong></div>
+      <div class="shop-kit"><span>下局补给</span><strong id="shop-purchase">每种限购一份</strong><button id="shop-try" type="button" hidden>练习商店</button></div>
       <p id="shop-feedback" aria-live="polite" role="status"></p>
     </div>
   </section>
@@ -700,7 +707,6 @@ body[data-state="dine"] #tutorial-skip {left:max(2cqw,env(safe-area-inset-left))
   <div id="wet-control" hidden><b>湿滑通道</b><span id="wet-direction">按住滑动</span><span id="wet-radar" role="img"><i></i><i></i><i></i></span></div>
   <button type="button" id="tutorial-skip" class="circle text-tool" aria-label="跳过教程" hidden>跳过</button>
   <div id="touch-actions" class="touch-actions" hidden><button data-act="left" aria-label="向左">←</button><button data-act="right" aria-label="向右">→</button><button data-act="jump" aria-label="跳跃">↑ <span>跳跃</span></button><button data-act="slide" aria-label="下滑">↓ <span>下滑</span></button></div>
-  <div id="help-strip" aria-hidden="true"><span class="desktop-hint">方向键操作 · 双击变大</span><span class="mobile-hint">滑动操作 · 双击变大</span></div>
   <aside id="clown-greeting" aria-labelledby="clown-speaker" hidden>
     <div class="speech-bubble">
       <strong id="clown-speaker">小丑</strong>
@@ -722,6 +728,32 @@ body[data-state="dine"] #tutorial-skip {left:max(2cqw,env(safe-area-inset-left))
     </div>
     <div id="plates" aria-label="桌上的食物"></div>
   </section>
+  <template id="help-content">
+    <table class="controls-table" aria-label="触屏与键盘操作对照">
+      <thead><tr><th scope="col">动作</th><th scope="col">触屏操作</th><th scope="col">键盘操作</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">转弯与闪避</th><td>向左或向右滑动</td><td>← / → 或 A / D</td></tr>
+        <tr><th scope="row">跳跃</th><td>向上滑动</td><td>↑、W 或空格</td></tr>
+        <tr><th scope="row">下滑</th><td>向下滑动</td><td>↓ 或 S</td></tr>
+        <tr><th scope="row">湿滑通道</th><td>按住屏幕，左右拖动</td><td>按住 ← / → 或 A / D</td></tr>
+        <tr><th scope="row">巨大化</th><td>能量满时双击跑道</td><td>能量满时按 E</td></tr>
+        <tr><th scope="row">点选菜品</th><td>轻点对应食物</td><td>Tab 选择，Enter 确认</td></tr>
+        <tr><th scope="row">暂停</th><td>轻点暂停按钮</td><td>Esc 或 P</td></tr>
+      </tbody>
+    </table>
+    <details class="help-rule"><summary>跑道与障碍</summary>
+      <p>紫薯标示转弯方向和起跳位置。遇到断崖时跳跃，遇到收缩环时下滑。在湿滑通道内，沿路面完整的一侧滑行。</p>
+      <p>草莓塔从左侧飞来时向右闪避，从右侧飞来时向左闪避。遇到贵宾犬时向左闪避，遇到安全帽鸭时向右闪避。</p>
+    </details>
+    <details class="help-rule"><summary>能量与补给</summary>
+      <p>在无尽模式中，能量为空时，收集 <strong id="help-energy-goal"></strong> 个紫薯即可蓄满。巨大化持续 7 秒，期间仍需手动转弯。</p>
+      <p>巨大化期间接触草莓塔，或跳过餐车接住盒饭，均可恢复 1 格生命值，最多恢复至本局上限。携带小浣熊时，每次巨大化结束会获得一份随机补给。可在商店升级生命值上限和蓄能速度。</p>
+    </details>
+    <details class="help-rule"><summary>餐厅与复活</summary>
+      <p>进入六七餐厅后，在倒计时结束前按菜单顺序点击食物。点错会扣除 1 格生命值，并从第一道菜重新开始，倒计时继续。</p>
+      <p>无尽模式中，用餐超时或生命值耗尽时可选择复活。本局首次使用时间宝石复活消耗 1 颗，此后每次多消耗 1 颗。持有滚木辣条时，每局另有 3 次免费复活机会。两种方式均提供 3 秒无敌时间。</p>
+    </details>
+  </template>
   <section id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden><div class="dialog"><span id="modal-kicker"></span><h2 id="modal-title"></h2><div id="modal-copy"></div><div id="modal-actions"></div></div></section>
 </main>
 <script>/**
@@ -977,15 +1009,24 @@ function createRunTrack(random = Math.random) {
     setRestaurant(next);
     return diner;
   }
-  function reset(capacity=3,launchDistance=0) {
+  function reset(capacity=3,launchDistance=0,training=null) {
+    distance=0;
+    route=training?.route||createRunRoute(Math.floor(random()*0x7fffffff),launchDistance);
+    if(training){
+      practice=true;lives=maxLives=capacity;events=training.events.slice();wetSections=training.water.slice();
+      clearAfterExit=0;reserveRestaurant(training.restaurant);
+      return;
+    }
+    startEndless(capacity,launchDistance);
+  }
+  function startEndless(capacity,launchDistance) {
     practice=false;
-    route=createRunRoute(Math.floor(random()*0x7fffffff),launchDistance);
     firstEvent=launchDistance+between(30,42);
     const firstDiner=launchDistance+between(235,295);
     opening=shuffled(['poodle','duck','slide','jump']);
     opening.splice(1,0,...shuffled(['turn','cliff']));
     maxLives=Number.isFinite(capacity)?Math.min(6,Math.max(3,Math.floor(capacity))):3;
-    distance=0;lives=maxLives;events=[];cursor=launchDistance;sequence=0;bag=[];visits=0;
+    lives=maxLives;events=[];cursor=launchDistance;sequence=0;bag=[];visits=0;
     wetSections=[];
     nextGapSide=random()<.5?-1:1;
     // The wet passage becomes visible from 48m away. Reserve twenty seconds of
@@ -1003,17 +1044,13 @@ function createRunTrack(random = Math.random) {
     while(events.length && events[0].s<distance-12)events.shift();
     while(wetSections.length&&wetSections[0].end<distance-25)wetSections.shift();
   }
-  function practiceSection(start,roadEvents,water,restaurant) {
-    practice=true;distance=start;events=roadEvents;wetSections=water;
-    clearAfterExit=0;reserveRestaurant(restaurant);
-  }
   reset();
   return {
-    reset,advance,practiceSection,
+    reset,advance,startEndless,
     get route(){return route;},
     speedAt,setRestaurant,advanceRestaurant,
     get restaurantDistance(){return diner;},
-    isPlayableEvent(event){return event.s>=clearAfterExit && (event.s<=reserveFrom||event.s>=reserveTo);},
+    isPlayableEvent(event){return practice||event.s>=clearAfterExit && (event.s<=reserveFrom||event.s>=reserveTo);},
     miss(){lives=Math.max(0,lives-1);return lives;},
     heal(count=1){lives=Math.min(maxLives,lives+count);return lives;},
     revive(){lives=Math.max(1,lives);return lives;},
@@ -2585,7 +2622,7 @@ function createCoursePlay(T,scene,world) {
       add(signs[ev.kind],dummy);
     }
     if(practicePickups)for(const pickup of practicePickups){
-      if(pickup.s<s-1.1||removed.has(pickup.s))continue;
+      if(pickup.s<s-1.1||pickup.s>s+58||removed.has(pickup.s))continue;
       drawPickup(pickup.s,0,0,!!pickup.gem,pickup.s,false,true);
     }
     for(let i=first;!practicePickups&&i<=last;i++){
@@ -3479,7 +3516,7 @@ function createPracticeShopPanel(panel,selectShelf){
   const trialButton=document.createElement('button');
   trialButton.type='button';trialButton.id='practice-shop-trial';trialButton.textContent='试跑永久装备';
   const finish=document.createElement('button');
-  finish.type='button';finish.id='practice-shop-done';finish.textContent='进入无尽跑酷';
+  finish.type='button';finish.id='practice-shop-done';finish.textContent='返回商店';
   actions.append(trialButton,finish);
   finish.onclick=()=>complete(false);trialButton.onclick=()=>complete(true);
   function complete(trial=false){
@@ -3661,6 +3698,7 @@ function createMJShop({onOpen,onClose,onExchange,onWalletChange}) {
     items.replaceChildren();
     items.hidden=shelf==='exchange';
     $('#exchange-offer').hidden=shelf!=='exchange';
+    $('#shop-try').hidden=shelf!=='special'||Boolean(practiceSave);
     if(shelf==='training'){
       for(const item of training){
         const row=document.createElement('article');
@@ -5145,59 +5183,38 @@ function createGoldenPython(T,scene){
   return {root,update};
 }
 
-// Each lesson uses the same road actors, inputs and collision tests as the endless run.
-function createRunnerTutorial(){
-  const lessons=[
-    ['yams'],['jump','jump','jump'],['slide','slide','slide'],
-    ['turnLeft','turn','left'],['turnRight','turn','right'],['cliff','cliff','jump'],
-    ['poodle','poodle','left'],['duck','duck','right'],
-    ['berryLeft','strawberry','right'],['berryRight','strawberry','left'],
-    ['bento','bento','jump'],['drink','drink'],['pilotJump','jump'],
-    ['giant','strawberry','grow'],['giantTurn','turn','left'],
-    ['wet'],['wetCover'],['diner'],['revive','jump'],['shop'],
-    ['goldFlight'],['double','drink'],['shieldBlock','jump'],['skipDiner'],
-    ['raccoon',null,'grow'],['freeRevive','jump']
-  ].map(([id,kind,action])=>({id,kind,action}));
-  const trialStart=lessons.findIndex(lesson=>lesson.id==='goldFlight');
-  const tutorial={index:0,trialStart,get lesson(){return lessons[this.index];},
-    get last(){return this.index===lessons.length-1;}};
-  tutorial.prepare=function(track,world,retry=false){
-    const {id,kind,action}=this.lesson;
-    let start=retry?this.start:track.distance;
-    let at=start+14;
-    if(kind==='turn'){
-      at=track.route.nextBend(start+15);
-      while((track.route.sample(at+3.5).heading>track.route.sample(at-3.5).heading)!==(action==='left')){
-        at=track.route.nextBend(at+1);
-      }
-      start=world.turnStart(at)-12;
-    }
-    const event=kind?{kind,s:at,passed:false}:null;
-    if(kind==='strawberry')event.side=id==='berryRight'?1:-1;
-    if(kind==='drink')event.potion=id==='double'?'double':'pilot';
-    let gate=Infinity,end=at+2,pickups=[],water=[],restaurant=null;
-    if(action==='grow')gate=at-4;
-    else if(kind==='turn'){gate=world.turnStart(at)+.15;end=world.turnExit(at)+1;}
-    else if(action)gate=at-2.65;
-    if(id==='yams'){pickups=[3,6,9].map(offset=>({s:start+offset}));end=start+13;}
-    if(id==='giant'||id==='raccoon')pickups=[{s:start+4}];
-    if(id==='double'){pickups=[{s:at+3}];end=at+6;}
-    if(id==='wet'){
-      water=[{start:start+1,end:start+26,gaps:[{start:start+10,end:start+20,side:-1}],hazards:[]}];
-      gate=start+8;end=start+27;
-    }
-    if(id==='wetCover'){
-      water=[{start:start+.2,end:start+18,gaps:[],hazards:[{s:start+11,kind:'wet',lane:0,passed:false}]}];
-      gate=start+8;end=start+19;
-    }
-    if(id==='diner'||id==='skipDiner')restaurant=at;
-    if(id==='revive'&&(!retry||!this.collected))pickups=[{s:start+5,gem:true}];
-    const keptGem=id==='revive'&&retry&&this.collected?1:0;
-    const attempt=retry?this.attempt+1:1;
-    Object.assign(this,{start,event,pickups,gate,end,attempt,waiting:0,waterDemo:false,released:false,retry:false,elapsed:0,collected:keptGem,revived:false,reward:false});
-    track.practiceSection(start,event?[event]:[],water,restaurant);
-  };
-  return tutorial;
+// The road is laid out once. Inputs, movement, collision, and rewards use the endless runner systems.
+function createRunnerTutorial(equipment=false,goldenAtExit=false){
+  const end=equipment?910:452;
+  const prefix=createRunRoute(67,equipment?670:0);
+  const next=createRunRoute(Math.floor(Math.random()*0x7fffffff),goldenAtExit?670:0);
+  const seam=prefix.sample(end),c=Math.cos(seam.heading),sn=Math.sin(seam.heading);
+  const slope=(prefix.sample(end+.1).y-prefix.sample(end-.1).y-next.sample(.1).y+next.sample(-.1).y)/.2;
+  const route={seed:prefix.seed,sample(s){
+    if(s<=end)return prefix.sample(s);
+    const d=s-end,p=next.sample(d);
+    return {x:seam.x+c*p.x+sn*p.z,z:seam.z-sn*p.x+c*p.z,
+      y:seam.y+p.y+slope*d*Math.exp(-d/4),heading:seam.heading+p.heading};
+  },nextBend(minimum){
+    if(minimum<end){const s=prefix.nextBend(minimum);if(s<end)return s;}
+    return end+next.nextBend(Math.max(0,minimum-end));
+  }};
+  function event(kind,s,extra){return {kind,s,passed:false,...extra};}
+  const events=equipment?[
+    event('drink',692,{potion:'double'}),event('jump',718),event('bento',748),
+    event('strawberry',809,{side:1}),event('jump',835),event('slide',857),event('cliff',882)
+  ]:[
+    event('jump',28),event('slide',52),event('turn',prefix.nextBend(77)),event('cliff',106),
+    event('poodle',131),event('turn',prefix.nextBend(149)),event('strawberry',178,{side:-1}),
+    event('strawberry',205,{side:1}),event('bento',231),event('duck',256),
+    event('strawberry',353,{side:-1}),event('drink',379,{potion:'pilot'}),event('jump',402)
+  ];
+  const water=equipment?[]:[{start:280,end:324,gaps:[{start:291,end:302,side:-1}],
+    hazards:[{s:315,kind:'wet',lane:0,passed:false}]}];
+  const yams=equipment?[679,683,698,702,706,731,735,759,763,782,786,790,794,798,802,849,869]:
+    [8,12,16,36,40,62,66,70,88,92,116,120,139,159,163,187,191,216,220,243,247,266,270,274,327,331,335,339,343,365,369,389,393,411,438,442];
+  const pickups=yams.map(s=>({s}));pickups.push({s:equipment?776:224,gem:true});
+  return {equipment,end,route,events,water,pickups,restaurant:equipment?770:425};
 }
 
 (function(){
@@ -5231,7 +5248,7 @@ function createRunnerTutorial(){
   let dodge=0,dodgeSign=0,stumble=0,impactSide=1,missedKind='',lastTap=null;
   let turnPose=null,gapFall=null;
   const flightDistance=670,flightDuration=3.6;
-  let goldenPython;
+  let goldenPython,flightOrigin=0,scoreOrigin=0;
   const gapFallDuration=.78;
   const reducedMotion=matchMedia('(prefers-reduced-motion: reduce)');
   const healthEffects=new Map();
@@ -5276,7 +5293,7 @@ function createRunnerTutorial(){
       gesture=null;lastTap=null;
     }
     state=next;age=0;doc.body.dataset.state=state;
-    $('#tutorial-skip').hidden=!training||!['run','flight','enter','dine','exit'].includes(state);
+    $('#tutorial-skip').hidden=!training||!['intro','run','flight','enter','dine','exit'].includes(state);
     syncMusic(next==='menu'||next==='opening');
     $('#settings-open').hidden=state!=='menu';$('#opening-skip').hidden=state!=='opening';
     openingVideo.hidden=state!=='opening'&&!(state==='paused'&&returnState==='opening');
@@ -5364,7 +5381,16 @@ function createRunnerTutorial(){
     musicToggle.onchange=()=>{musicEnabled=musicToggle.checked;write('mj67.musicEnabled',musicEnabled?'1':'0');syncMusic();};
     toggle.focus({preventScroll:true});
   }
-  function showHelp(){if(state!=='menu')return;setState('help');dialog('操作说明','怎么玩','<div class="instruction"><b>转弯 / 闪避</b><span>← → / A D / 左右滑</span></div><div class="instruction"><b>跳跃 / 滑行</b><span>↑ ↓ / W S / 上下滑</span></div><div class="instruction"><b>湿滑通道</b><span>按住滑动，沿完整一侧收紫薯</span></div><p>沿紫薯提示过弯或跳崖。贵宾犬左闪，安全帽鸭右闪，跳过盒饭车补一滴血。草莓塔从左飞来就右滑，从右飞来就左滑。巨大化时会一口吃下草莓塔，回一滴血。</p><p>当前收集 '+shop.energyCapacity+' 个紫薯可蓄满能量。双击跑道或按 E 变大 7 秒。巨大化时仍要滑动转弯。携带小浣熊时，每次巨大化结束都会随机获得一份盒饭或药水。商店可升级血量和蓄能速度。</p><p>进店按菜单顺序点菜。点错扣血并从第一道重吃，倒计时继续。复活后无敌 3 秒。</p>',[['开始狂奔','primary',start],['返回','secondary',menu]]);}
+  function showHelp(){
+    if(state!=='menu')return;
+    setState('help');
+    dialog('','操作说明',$('#help-content').innerHTML,[['开始狂奔','primary',start],['返回标题','secondary',menu]]);
+    $('#help-energy-goal').textContent=String(shop.energyCapacity);
+    const title=$('#modal-title');
+    title.tabIndex=-1;
+    title.focus({preventScroll:true});
+    $('.dialog').scrollTop=0;
+  }
   let savedAge=0, savedFocus=null;
   function pause(){
     if(!['opening','flight','run','dine','defeat','crash','meal-impact','intro','enter','exit'].includes(state))return;
@@ -5411,115 +5437,61 @@ function createRunnerTutorial(){
   function launchRequestedRun(){
     if(requestPractice){
       requestPractice=false;
+      training=createRunnerTutorial(false,shop.hasGoldenPython);
       shop.startPractice();
-      training=createRunnerTutorial();
       practicedThisSession=true;write(tutorialKey,'done');
     }
     beginRun();
   }
+  function clearPractice(){
+    training=null;$('#tutorial-skip').hidden=true;delete stage.dataset.lesson;
+    shop.endPractice();
+  }
+  function equipmentShop(){
+    if(state!=='shop'||training)return;
+    unlock();shop.startPractice();training=createRunnerTutorial(true);
+    shop.openPracticeShop(()=>leaveTutorial(true),()=>{
+      shop.startEquippedPracticeRun();beginRun();
+    });
+  }
   function leaveTutorial(run){
     if(!training)return;
-    training=null;
-    $('#tutorial-skip').hidden=true;
-    delete stage.dataset.lesson;
-    shop.endPractice();
-    if(run)beginRun();
+    const equipment=training.equipment;
+    clearPractice();
+    if(!run)return;
+    if(equipment){
+      order.clear();shop.setOpen(false);setState('shop');return;
+    }
+    beginRun();
   }
-  function practiceLesson(retry=false){
-    const lesson=training.lesson;
-    training.prepare(track,world,retry);
-    stage.dataset.lesson=lesson.id;
-    mode='run';actionAge=jumpHeight=dodge=stumble=0;
-    turnPose=gapFall=null;lastTap=gesture=null;
-    if(lesson.id==='shop'){
-      setState('shop');
-      shop.openPracticeShop(()=>leaveTutorial(true),()=>{
-        training.index=training.trialStart;
-        shop.startEquippedPracticeRun();
-        beginRun();
-      });
-      return;
-    }
-    if(lesson.id==='bento'||lesson.id==='giant'){
-      track.heal(track.maxLives);track.miss();
-    }
-    if(lesson.action==='grow'){energy=maxEnergy-1;giant=pilot=0;pilotCue.hidden=true;}
-    if(lesson.id==='giantTurn')giant=Math.max(4,giant);
-    if(lesson.id==='shieldBlock'){shield=1;invincible=0;}
-    if(lesson.id==='revive'||lesson.id==='freeRevive'){
-      while(track.lives>1)track.miss();
-      giant=shield=pilot=invincible=0;pilotCue.hidden=true;
-    }
-    if(lesson.id==='wet'){giant=0;bodyScale=1;}
-    if(retry){course.reset();wet.reset();}
-    distanceNextDiner=track.restaurantDistance??Infinity;
-    world.setRestaurant(track.restaurantDistance);
-    if(lesson.id==='goldFlight'){
-      setState('flight');
-      goldenPython??=createGoldenPython(T,scene);
-      goldenPython.root.visible=true;actors.cucumber.visible=false;
-      toast('黄金巨蟒 · 飞跃 670 米',flightDuration);
-      playFx('goldLaunch');frameFlight(0);updateHud();return;
-    }
-    setState('run');toast('',0);syncCourse();trackCamera(true);updateHud();
+  function startFlight(){
+    flightOrigin=track.distance;
+    goldenPython??=createGoldenPython(T,scene);
+    goldenPython.root.visible=true;actors.cucumber.visible=false;pilotCue.hidden=true;
+    setState('flight');toast('黄金巨蟒 · 飞跃 670 米',flightDuration);
+    playFx('goldLaunch');frameFlight(0);
   }
-  function nextLesson(){
-    if(training.last){leaveTutorial(true);return;}
-    training.index++;
-    practiceLesson();
-  }
-  function retryLesson(){
-    if(training.attempt<3)practiceLesson(true);
-    else nextLesson();
-  }
-  function tutorialTravel(delta,dt){
-    if(!training||state!=='run'||training.released||track.distance+delta<training.gate)return delta;
-    const {id,action}=training.lesson;
-    const waterLesson=id==='wet'||id==='wetCover';
-    const ready=id==='wet'?wet.active&&wet.lateral>.78:
-      id==='wetCover'?wet.active&&Math.abs(wet.lateral)>.95:
-      action==='grow'?giant>0:
-      action==='jump'||action==='slide'?mode===action&&actionAge<.42:
-      training.event?.swipe===action;
-    if(!ready){
-      // Give the player's input priority, then demonstrate on the actual runner.
-      // Keep the scene moving while the obstacle is in striking distance.
-      training.waiting+=dt;
-      if(training.waiting<.85)return delta*.13;
-      if(waterLesson)training.waterDemo=true;
-      else if(action==='grow')grow();
-      else{
-        if(action==='jump'||action==='slide')mode='run';
-        act(action);
-      }
-    }
-    training.released=true;
-    return delta;
-  }
-  function updateTutorial(dt){
-    if(training.retry){retryLesson();return;}
-    const {id}=training.lesson;
-    if(id==='diner')return;
-    if(training.lesson.action==='grow'&&!training.collected&&track.distance>=training.gate){retryLesson();return;}
-    if(id==='revive'||id==='freeRevive'){
-      if(training.revived){
-        training.elapsed+=dt;
-        if(training.elapsed>=3)nextLesson();
-      }else if(track.distance>=training.end)retryLesson();
-      return;
-    }
-    if(track.distance<training.end||training.event&&!training.event.passed)return;
-    if(id==='raccoon'&&!training.reward)return;
-    if((id==='yams'||id==='double')&&!training.collected||id==='shieldBlock'&&shield>0){retryLesson();return;}
-    training.elapsed+=dt;
-    if(training.elapsed>=.55)nextLesson();
+  function completeCourse(){
+    if(training.equipment){leaveTutorial(true);return;}
+    clearPractice();
+    scoreOrigin=track.distance;
+    const pack=shop.startRun(),launch=shop.hasGoldenPython;
+    track.startEndless(shop.maxLives,scoreOrigin+(launch?flightDistance:0));
+    maxEnergy=shop.energyCapacity;energy=giant=pilot=shield=skip=doubleTimer=invincible=0;
+    pilotCueTime=0;pilotCue.hidden=true;diningCount=0;
+    actors.setRaccoons(shop.runHasRaccoons);
+    distanceNextDiner=track.restaurantDistance;world.setRestaurant(distanceNextDiner);
+    for(const effect of pack)applySupply(effect);
+    if(launch)startFlight();
+    updateHud();
   }
   function beginRun(){
     sounds.stop();sounds.setMusic(0,true);yamNote=0;
     const pack=shop.startRun();
-    maxEnergy=shop.energyCapacity;
-    const launch=shop.hasGoldenPython&&(!training||training.lesson.id==='goldFlight');
-    track.reset(shop.maxLives,launch?flightDistance:0);world.reset(track.route);course.reset();wet.reset();mj.reset();powers.reset();cleanupObstacles();order.clear();distanceNextDiner=track.restaurantDistance;diningCount=0;dinerProgress=0;
+    scoreOrigin=flightOrigin=0;
+    maxEnergy=training?8:shop.energyCapacity;
+    const launch=shop.hasGoldenPython;
+    track.reset(shop.maxLives,launch?flightDistance:0,training);world.reset(track.route);course.reset();wet.reset();mj.reset();powers.reset();cleanupObstacles();order.clear();distanceNextDiner=track.restaurantDistance;diningCount=0;dinerProgress=0;
     clearHealthEffects();
     energy=giant=shield=pilot=skip=invincible=doubleTimer=dodge=dodgeSign=stumble=0;
     chaseSide=chaseFrom=chaseTarget=-1;chaseMove=1;wetFraming=0;
@@ -5527,20 +5499,13 @@ function createRunnerTutorial(){
     world.setRestaurant(distanceNextDiner);mode='run';actionAge=0;jumpHeight=0;hitGlow=0;speed=track.speedAt(0);accumulator=0;prevTime=null;
     if(goldenPython)goldenPython.root.visible=false;
     actors.cucumber.visible=true;
-    if(training){
-      for(const effect of pack)applySupply(effect);
-      playFx('start');practiceLesson();doc.activeElement?.blur();return;
-    }
+    if(training)stage.dataset.lesson=training.equipment?'equipment':'course';
     setState(launch?'flight':'intro');
-    playFx(launch?'goldLaunch':'start');
     for(const effect of pack)applySupply(effect);
-    const arrival=pack.length>1?'本局补给已生效 · '+pack.length+' 份':supplies[pack[0]];
-    if(launch){
-      goldenPython??=createGoldenPython(T,scene);
-      goldenPython.root.visible=true;actors.cucumber.visible=false;pilotCue.hidden=true;
-      toast('黄金巨蟒 · 飞跃 670 米',flightDuration);
-      frameFlight(0);
-    }else{
+    if(launch)startFlight();
+    else{
+      playFx('start');
+      const arrival=pack.length>1?'本局补给已生效 · '+pack.length+' 份':supplies[pack[0]];
       toast(arrival||'跳入“霸”道！',1.15);
       syncCourse();trackCamera(true);
     }
@@ -5548,24 +5513,19 @@ function createRunnerTutorial(){
     doc.activeElement?.blur();
   }
   function recordScore(){
-    const meters=Math.floor(track.distance);if(!training&&meters>best){best=meters;write('mj67.personalBest',best)}
+    const meters=Math.floor(track.distance-scoreOrigin);if(!training&&meters>best){best=meters;write('mj67.personalBest',best)}
     return meters;
   }
   function finish(restaurantReason){
     const meters=recordScore();
     setState('over');playFx('over');
     if(restaurantReason)$('#hud').hidden=true;
-    if(training&&training.lesson.id==='diner'){
-      dialog('',restaurantReason,'',[
-        ['再试一次','primary',()=>{track.heal(track.maxLives);serve();}],
-        ['跳过教程','secondary',()=>leaveTutorial(true)]]);
-      return;
-    }
+
     const options=[];
     if(shop.freeRevives>0)options.push(['辣条复活 · 余 '+shop.freeRevives+' 次','primary',()=>revive('free',restaurantReason)]);
     const affordable=shop.gems>=shop.gemReviveCost;
-    if(!training||training.lesson.id!=='freeRevive')options.push(['时间宝石复活 · 需 '+shop.gemReviveCost+' 颗','primary',()=>revive('gem',restaurantReason),{id:'gem-revive',disabled:!affordable}]);
-    if(training)options.push(['跳过教程','secondary',()=>leaveTutorial(true)]);
+    options.push(['时间宝石复活 · 需 '+shop.gemReviveCost+' 颗','primary',()=>revive('gem',restaurantReason),{id:'gem-revive',disabled:!affordable}]);
+    if(training)options.push(['返回商店','secondary',()=>leaveTutorial(true)]);
     else options.push(['再跑一次',shop.freeRevives||affordable?'secondary':'primary',start,{id:'retry-run'}],['回到标题','secondary',menu]);
     const title=restaurantReason?'你输了':'追逐结束';
     const wallet='<div class="revive-wallet" role="status"><span><i class="exchange-gem" aria-hidden="true"></i>持有时间宝石</span><strong id="revive-wallet-gems">'+shop.gems.toLocaleString('zh-CN')+' 颗</strong></div>';
@@ -5581,6 +5541,7 @@ function createRunnerTutorial(){
     if($('#retry-run'))$('#retry-run').className=button.disabled&&!shop.freeRevives?'primary':'secondary';
   }
   function nextRestaurant(){
+    if(training){distanceNextDiner=Infinity;return;}
     distanceNextDiner=track.advanceRestaurant();world.setRestaurant(distanceNextDiner);
   }
   function revive(kind,restaurantReason){
@@ -5592,7 +5553,6 @@ function createRunnerTutorial(){
     if(gapFall)wet.recoverGap();
     lastTap=null;turnPose=null;gapFall=null;invincible=3;prevTime=null;accumulator=0;
     order.clear();setState('run');toast('复活 · 3秒无敌',1.3);
-    if(training)training.revived=true;
     playFx('revive');syncCourse();trackCamera(true);updateHud();
     doc.activeElement?.blur();
   }
@@ -5662,7 +5622,7 @@ function createRunnerTutorial(){
   function turnDeadline(ev){return world.turnExit(ev.s)+Math.min(1.8,track.speedAt(ev.s)*.16);}
   function tartSeconds(ev){return (ev.s-track.distance)/track.speedAt(ev.s);}
   function warnTart(ev,seconds){
-    if(!ev||ev.passed||seconds>berryLookahead||(training?.lesson.id==='giant'&&giant<=0)){
+    if(!ev||ev.passed||seconds>berryLookahead){
       if(!berryWarning.hidden)berryWarning.hidden=true;
       return;
     }
@@ -5733,11 +5693,12 @@ function createRunnerTutorial(){
     hitGlow=shielded?.3:.72;actors.resetSip();
     powers.collide(ground,actors.runner.rotation.y,shielded);
   }
+  function loseHeart(){
+    if(training&&!training.equipment&&track.lives===1)return 1;
+    return track.miss();
+  }
   function hitRoad(ev,action){
-    if(training?.lesson.id==='revive'&&!training.collected){training.retry=true;return;}
-    if(training&&!['shieldBlock','revive','freeRevive'].includes(training.lesson.id)){
-      roadImpact(ev,action,false);playFx('hit');training.retry=true;return;
-    }
+
     if(invincible>0)return;
     roadImpact(ev,action,shield>0);
     if(shield>0){
@@ -5747,7 +5708,8 @@ function createRunnerTutorial(){
     if(ev.kind==='duck'){
       energy=0;toast('安全帽鸭 · 能量清空',1.1);updateHud();return;
     }
-    const lives=track.miss();updateHud();flashHealth(false);
+    const previous=track.lives,lives=loseHeart();updateHud();flashHealth(false);
+    if(lives===previous)return;
     if(lives===0){recordScore();setState('crash');return;}
     toast(ev.kind==='wetGap'?'滑进缺口 · 血量 −1':ev.kind==='cliff'?'跌落断崖 · 血量 −1':ev.kind==='turn'?'错过转弯 · 血量 −1':'撞到了 · 血量 −1',1.05);
   }
@@ -5808,7 +5770,6 @@ function createRunnerTutorial(){
     }
   }
   function coach(){
-    if(training&&['shieldBlock','pilotJump','revive','freeRevive'].includes(training.lesson.id))return;
     if(wet.active)return;
     const entry=track.wetSections.find(section=>!section.announced&&section.start>=track.distance&&section.start-track.distance<speed*1.8);
     if(entry){entry.announced=true;toast('前方湿滑通道 · 按住滑动',1.4);return;}
@@ -5848,7 +5809,7 @@ function createRunnerTutorial(){
   function wrongMeal(){
     if(state!=='dine')return;
     if(invincible>0){order.resetProgress();return;}
-    const lives=track.miss();updateHud();flashHealth(true);
+    const lives=loseHeart();updateHud();flashHealth(true);
     playFx('wrong');
     if(!lives){recordScore();order.lock();setState('meal-impact');return;}
     order.resetProgress();
@@ -5856,6 +5817,7 @@ function createRunnerTutorial(){
   function loseMeal(reason){
     if(state!=='dine'&&state!=='meal-impact')return;
     if(state==='dine')playFx('wrong');
+    if(training&&!training.equipment){order.clear();setState('exit');dinerProgress=0;return;}
     mealLossReason=reason;
     recordScore();
     setState('defeat');order.clear();prevTime=null;accumulator=0;
@@ -5942,9 +5904,10 @@ function createRunnerTutorial(){
   }
   function frameFlight(t){
     const p=t*t*(3-2*t);
-    track.advance(Math.max(0,flightDistance*p-track.distance));
+    track.advance(Math.max(0,flightOrigin+flightDistance*p-track.distance));
     world.update(track.distance);
-    const landing=Math.min(1,(1-t)/.20),lift=landing*landing*(3-2*landing);
+    const landing=Math.min(1,(1-t)/.20),takeoff=flightOrigin>0?Math.min(1,t/.14):1;
+    const lift=landing*landing*(3-2*landing)*takeoff*takeoff*(3-2*takeoff);
     const airborne=Math.sin(Math.PI*t)**.8;
     const size=lift*(.72+.28*Math.min(1,t/.10));
     const height=(.22+1.22*airborne)*lift;
@@ -5958,9 +5921,9 @@ function createRunnerTutorial(){
     const normalBack=narrow?6.85:5.95,normalSide=narrow?.12:.50,normalY=narrow?3.35:3.05;
     const viewSide=normalSide+lift*(narrow?2.20:3.55);
     const f=world.sample(s-normalBack-lift*1.2);
-    camera.position.set(f.x+viewSide,f.y+normalY+height*.85,f.z);
+    camera.position.set(f.x+viewSide*Math.cos(f.heading),f.y+normalY+height*.85,f.z-viewSide*Math.sin(f.heading));
     const aim=world.sample(s+4.5);
-    camera.lookAt(aim.x-.47*lift,aim.y+.94+height*.83,aim.z);
+    camera.lookAt(aim.x-.47*lift*Math.cos(aim.heading),aim.y+.94+height*.83,aim.z+.47*lift*Math.sin(aim.heading));
     const fov=61+(reducedMotion.matches?0:4*airborne);
     if(Math.abs(fov-camera.fov)>.015){camera.fov=fov;camera.updateProjectionMatrix();}
   }
@@ -5973,7 +5936,6 @@ function createRunnerTutorial(){
       if(t>=1){
         goldenPython.root.visible=false;actors.cucumber.visible=true;
         setState('run');toast('',0);playFx('goldLand');
-        if(training){nextLesson();return;}
         syncCourse();trackCamera(true);
       }
       return;
@@ -6008,7 +5970,6 @@ function createRunnerTutorial(){
     if(state==='exit'){
       dinerProgress=Math.min(1,age/.95);
       if(age>=1.25){
-        if(training){nextLesson();return;}
         nextRestaurant();mode='run';actionAge=0;jumpHeight=0;setState('run');syncCourse();toast('继续狂奔',.8);
       }
       return;
@@ -6019,11 +5980,9 @@ function createRunnerTutorial(){
       assist();
       const wasGiant=giant>0;
       giant=Math.max(0,giant-dt);pilot=Math.max(0,pilot-dt);
-      if(training?.lesson.id==='giantTurn')giant=Math.max(1,giant);
       doubleTimer=Math.max(0,doubleTimer-dt);
       if(wasGiant&&giant===0&&shop.runHasRaccoons){
         useSupply(bonusPool[Math.floor(Math.random()*bonusPool.length)],true);
-        if(training)training.reward=true;
       }
     }
     if(pilotCueTime>0){
@@ -6033,9 +5992,9 @@ function createRunnerTutorial(){
     stumble=Math.max(0,stumble-dt);dodge=Math.max(0,dodge-dt);
     bodyScale+=( (giant>0?2.25:1)-bodyScale)*Math.min(1,dt*9);
     speed=track.speedAt(track.distance);
-    track.advance(tutorialTravel((state==='enter'?5.2:speed*(1-.48*stumble/recoilDuration))*dt,dt));
+    track.advance((state==='enter'?5.2:speed*(1-.48*stumble/recoilDuration))*dt);
     const wasWet=wet.active;
-    const wetHit=state==='run'&&!gapFall?wet.step(dt,track.distance,track.wetSections,pilot>0||training?.waterDemo,pilot>0?wetAssist:null):null;
+    const wetHit=state==='run'&&!gapFall?wet.step(dt,track.distance,track.wetSections,pilot>0,wetAssist):null;
     if(wet.active!==wasWet){
       mode='run';actionAge=jumpHeight=dodge=0;lastTap=null;
       if(wet.active){
@@ -6070,7 +6029,6 @@ function createRunnerTutorial(){
     }
     if((state==='run'||state==='intro')&&!gapFall){
       const found=course.collect(track.distance,jumpHeight,giant>0,wet.lateral,wet.active);
-      if(training)training.collected+=found.potatoes+found.gems;
       if(found.potatoes){
         const wasFull=energy===maxEnergy;
         shop.collectPotatoes(found.potatoes,doubleTimer>0);
@@ -6083,12 +6041,11 @@ function createRunnerTutorial(){
     updateHud();
     if(state==='enter'){if(age>=.82)serve();return;}
     if(state==='run'){checkPass();if(state!=='run')return;coach();
-      if(training){updateTutorial(dt);if(state!=='run')return;}
+      if(training&&track.distance>=training.end){completeCourse();return;}
       if(track.distance>=distanceNextDiner){
         if(giant>0||skip>0){
           const enlarged=giant>0;if(!enlarged)skip--;
-          if(training){distanceNextDiner=Infinity;}
-          else nextRestaurant();
+          nextRestaurant();
           toast(enlarged?'巨大化 · 踏过餐厅':'直通饮料 · 越过餐厅',1);
         }else{mode='run';jumpHeight=0;setState('enter');toast('六七餐厅',.7);}
       }
@@ -6144,6 +6101,7 @@ function createRunnerTutorial(){
     $('#start').onclick=start;$('#help').onclick=showHelp;$('#pause').onclick=pause;
     $('#tutorial-open').onclick=()=>{if(state==='menu'){unlock();requestPractice=true;launchRequestedRun();}};
     $('#tutorial-skip').onclick=()=>leaveTutorial(true);
+    $('#shop-try').onclick=equipmentShop;
     $('#settings-open').onclick=showSettings;$('#opening-skip').onclick=finishOpening;
     openingVideo.addEventListener('ended',()=>{if(openingVideo.ended)finishOpening();});
     openingVideo.addEventListener('error',finishOpening);
