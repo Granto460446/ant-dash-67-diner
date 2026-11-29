@@ -449,6 +449,8 @@ body[data-state="opening"] .brand {visibility:hidden;}
 .opening-setting input:checked {background:#cbeb61;border-color:#394823;}
 .opening-setting input:checked::after {left:23px;background:#394823;}
 .opening-setting input:focus-visible {outline:3px solid #966115;outline-offset:3px;}
+#offline-setting {cursor:default;}
+#offline-setting span:last-child {color:#594c51;font-size:.88em;font-weight:650;text-align:end;}
 #pilot-cue {position:absolute;z-index:4;left:4.2cqw;bottom:17cqh;display:flex;align-items:center;gap:.45em;padding:.32em .68em .32em .38em;border:1px solid #ffb14a;border-radius:6px;background:#291c19ed;color:#fff1cc;font-size:clamp(12px,3.6cqw,18px);pointer-events:none;}
 #pilot-cue i {display:grid;place-items:center;width:1.55em;height:1.55em;border-radius:3px;background:#ffb34c;color:#322115;font:900 1.1em/1 system-ui;}
 #loading {
@@ -654,7 +656,7 @@ body[data-state="dine"] #tutorial-skip {left:max(2cqw,env(safe-area-inset-left))
     }
     nextTip();
     const rotation=setInterval(()=>{if(!document.hidden)nextTip();},6500);
-    const recoveryUrl='media/runner-f7c42dfd55c5eaa9.js';
+    const recoveryUrl='media/runner-3453809932c8d118.js';
     let alarm,attempt=0,finishedLoading=false;
     function finished(){
       finishedLoading=true;
@@ -698,6 +700,42 @@ body[data-state="dine"] #tutorial-skip {left:max(2cqw,env(safe-area-inset-left))
       retry.hidden=true;attempt=0;recover();
     };
   })();
+  // Registration happens after the menu is usable. An unavailable cache never delays play.
+(function(){
+  function status(value){
+    if(window.runnerOfflineState===value)return;
+    window.runnerOfflineState=value;
+    window.dispatchEvent(new Event('runner-offline-state'));
+  }
+  if(!window.isSecureContext||!('serviceWorker' in navigator)){status('unavailable');return;}
+  status('saving');
+  let pending=false;
+  async function enable(){
+    if(pending)return;
+    pending=true;
+    try{
+      const reg=await navigator.serviceWorker.register('./sw.js',{updateViaCache:'none'});
+      const check=()=>{
+        const active=reg.active;
+        if(active?.state==='activated')status('ready');
+        else if(!reg.installing&&!reg.waiting&&!active)status('unavailable');
+      };
+      function watch(worker){
+        if(!worker)return;
+        worker.addEventListener('statechange',check);
+        check();
+      }
+      reg.addEventListener('updatefound',()=>watch(reg.installing));
+      navigator.serviceWorker.addEventListener('controllerchange',check);
+      watch(reg.installing||reg.waiting||reg.active);
+      check();
+    }catch{status('unavailable');}
+    finally{pending=false;}
+  }
+  window.addEventListener('runner-ready',enable,{once:true});
+  window.addEventListener('online',()=>{if(window.runnerOfflineState==='unavailable')enable();});
+})();
+
   </script>
 </main>
 <script id="runner-inline">(function(){
@@ -5389,10 +5427,20 @@ function createRunnerTutorial(equipment=false,goldenAtExit=false){
     $('#modal-kicker').hidden=!kicker;$('#modal-kicker').textContent=kicker;$('#modal-title').textContent=title;$('#modal-copy').hidden=!copy;$('#modal-copy').innerHTML=copy;buttons(actions);
   }
   function closeSettings(){menu();$('#settings-open').focus({preventScroll:true});}
+  function updateOfflineSetting(){
+    if(state!=='settings')return;
+    const row=$('#offline-setting');
+    if(!row)return;
+    const status=window.runnerOfflineState??(location.protocol==='file:'?'ready':null);
+    const text=status==='ready'?'可以断网游玩':status==='saving'?'正在保存…':status==='unavailable'?'暂不能离线游玩':'';
+    row.hidden=!text;
+    if(row.lastElementChild.textContent!==text)row.lastElementChild.textContent=text;
+  }
   function showSettings(){
     if(state!=='menu')return;
     setState('settings');
-    dialog('','设置','<label class="opening-setting" for="opening-enabled"><span>播放开场动画</span><input type="checkbox" id="opening-enabled" role="switch"></label><label class="opening-setting" for="music-enabled"><span>跑酷主题曲</span><input type="checkbox" id="music-enabled" role="switch"></label>',[['返回标题','primary',closeSettings]]);
+    dialog('','设置','<label class="opening-setting" for="opening-enabled"><span>播放开场动画</span><input type="checkbox" id="opening-enabled" role="switch"></label><label class="opening-setting" for="music-enabled"><span>跑酷主题曲</span><input type="checkbox" id="music-enabled" role="switch"></label><div class="opening-setting" id="offline-setting" role="status" hidden><span>离线跑道</span><span></span></div>',[['返回标题','primary',closeSettings]]);
+    updateOfflineSetting();
     const toggle=$('#opening-enabled');
     toggle.checked=openingEnabled;
     toggle.onchange=()=>{openingEnabled=toggle.checked;write('mj67.openingEnabled',openingEnabled?'1':'0');};
@@ -6186,6 +6234,7 @@ function createRunnerTutorial(equipment=false,goldenAtExit=false){
     else renderer.render(scene,camera);
   }
   function bind(){
+    window.addEventListener('runner-offline-state',updateOfflineSetting);
     $('#start').onclick=start;$('#help').onclick=showHelp;$('#pause').onclick=pause;
     $('#tutorial-open').onclick=()=>{if(state==='menu'){unlock();requestPractice=true;launchRequestedRun();}};
     $('#tutorial-skip').onclick=()=>leaveTutorial(true);
