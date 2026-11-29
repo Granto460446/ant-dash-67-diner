@@ -1,0 +1,389 @@
+{
+  "sampleRate": 32000,
+  "license": "CC0-1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "libraries": {
+    "props": {
+      "author": "Vehicle (Jan Schupke)",
+      "title": "Fantasy Accessory SFX Library",
+      "url": "https://opengameart.org/content/fantasy-accessory-sfx-library"
+    },
+    "laboratory": {
+      "author": "rubberduck",
+      "title": "100 CC0 SFX",
+      "url": "https://opengameart.org/content/100-cc0-sfx"
+    },
+    "steps": {
+      "author": "rubberduck",
+      "title": "100 CC0 SFX 2",
+      "url": "https://opengameart.org/content/100-cc0-sfx-2"
+    },
+    "house": {
+      "author": "OwlishMedia",
+      "title": "202 More Sound Effects",
+      "url": "https://opengameart.org/content/202-more-sound-effects"
+    }
+  },
+  "clips": {
+    "cork1": {
+      "library": "props",
+      "file": "sfx/bottle-clay-uncork-01.wav",
+      "sourceSHA256": "97ee737089a5dc3e918b98ca3a0c1b8f43e83f71cb8911530cf378dca7efda2d",
+      "startInConvertedTake": 1152,
+      "offset": 0,
+      "frames": 7296
+    },
+    "cork2": {
+      "library": "props",
+      "file": "sfx/bottle-clay-uncork-03.wav",
+      "sourceSHA256": "714197c40c88025a569f92942a2cbf965d8a52b60c2b5ae2ee78586f8ead7f42",
+      "startInConvertedTake": 960,
+      "offset": 7296,
+      "frames": 10176
+    },
+    "cork3": {
+      "library": "props",
+      "file": "sfx/bottle-glass-uncork-02.wav",
+      "sourceSHA256": "0ba155957042afac710c80c00d5ce9973b5e12cec0d7fd62f5e28376b6e93808",
+      "startInConvertedTake": 1248,
+      "offset": 17472,
+      "frames": 9024
+    },
+    "nuts1": {
+      "library": "props",
+      "file": "sfx/wood-bowl-drop-nuts-01.wav",
+      "sourceSHA256": "33ff1ee7ff2251a3366a6f27a6e3bae972c9f7d1f05dda9b9df9c0895914c159",
+      "startInConvertedTake": 4128,
+      "offset": 26496,
+      "frames": 54400
+    },
+    "nuts2": {
+      "library": "props",
+      "file": "sfx/wood-bowl-drop-nuts-04.wav",
+      "sourceSHA256": "e01abc1ed818a0adbb83bab2d2dcbf159074527cdf0ab8cbc217ab9f3f57beaf",
+      "startInConvertedTake": 2304,
+      "offset": 80896,
+      "frames": 49536
+    },
+    "nuts3": {
+      "library": "props",
+      "file": "sfx/wood-bowl-drop-nuts-06.wav",
+      "sourceSHA256": "9c50c0b7c3f86f36b6853eb60605427e4c974cb1b6a86d3d6c774a2c317bc9ad",
+      "startInConvertedTake": 3552,
+      "offset": 130432,
+      "frames": 54400
+    },
+    "spoon": {
+      "library": "props",
+      "file": "sfx/wood-bowl-drop-metal-spoon-02.wav",
+      "sourceSHA256": "b55ff3367b9095e5ed0fd2c0f891bba74cd41efe4c4f14f366973ef76a272c96",
+      "startInConvertedTake": 1056,
+      "offset": 184832,
+      "frames": 10368
+    },
+    "bowl": {
+      "library": "props",
+      "file": "sfx/wood-bowl-put-wood-05.wav",
+      "sourceSHA256": "30ec1f729acb3f3378b49b8e8b15f7c586627da532bfd5429dfcb4eec9e2a671",
+      "startInConvertedTake": 1344,
+      "offset": 195200,
+      "frames": 14496
+    },
+    "grains": {
+      "library": "props",
+      "file": "sfx/metal-pot-drop-grain-03.wav",
+      "sourceSHA256": "9dbc42286ca74743d73e79d388fd7eb5ab756d1da93bb1b20afc846dfbd543ea",
+      "startInConvertedTake": 2784,
+      "offset": 209696,
+      "frames": 46080
+    },
+    "wood": {
+      "library": "props",
+      "file": "sfx/wood-bowl-hit-wood-spoon-01.wav",
+      "sourceSHA256": "dac92db04d0a040d1d862638b26f0d0c0218b8fa27a2535728103ef24bcc8858",
+      "startInConvertedTake": 576,
+      "offset": 255776,
+      "frames": 2016
+    },
+    "vials": {
+      "library": "props",
+      "file": "sfx/vials-glass-rattle-02.wav",
+      "sourceSHA256": "9a61d013aa5567bfd328967f23dd605e498805c6567b979a9e27090c924dd0d7",
+      "startInConvertedTake": 1440,
+      "offset": 257792,
+      "frames": 16992
+    },
+    "glassDrop": {
+      "library": "props",
+      "file": "sfx/vial-glass-small-drop-01.wav",
+      "sourceSHA256": "3a6807cb1d5a7f0a0622ae5760415ad0ac0c73b66d4a40c094cc65472a19d1d5",
+      "startInConvertedTake": 1056,
+      "offset": 274784,
+      "frames": 16608
+    },
+    "coin": {
+      "library": "props",
+      "file": "sfx/coinflip-02.wav",
+      "sourceSHA256": "44215b7af83d7e0d569b30898c94c5372e080675c05e3a030cfe1a764f843bc5",
+      "startInConvertedTake": 960,
+      "offset": 291392,
+      "frames": 3168
+    },
+    "coins": {
+      "library": "props",
+      "file": "sfx/coins-shake-02.wav",
+      "sourceSHA256": "a37bac4d4a9eba05c030b3214e3d7b7fab817c0f6d06cad213d39933e2b9baed",
+      "startInConvertedTake": 5856,
+      "offset": 294560,
+      "frames": 20448
+    },
+    "seeds": {
+      "library": "props",
+      "file": "sfx/bottle-coffee-shake-02.wav",
+      "sourceSHA256": "4353d15fbfdb31095aff4ce3566d729432e945dd8e185e9928e312031c6cf1a7",
+      "startInConvertedTake": 2592,
+      "offset": 315008,
+      "frames": 21504
+    },
+    "keys": {
+      "library": "props",
+      "file": "sfx/keys-rattle-02.wav",
+      "sourceSHA256": "eaf1184df0feb21aa99dd28999d9f2ccc8df49ee42c6e21da3587f9d3728144b",
+      "startInConvertedTake": 1248,
+      "offset": 336512,
+      "frames": 26208
+    },
+    "lock": {
+      "library": "props",
+      "file": "sfx/keyhole-lockbox-unlock-01.wav",
+      "sourceSHA256": "4a8307c941dc56d984fc460b4730b70bf4833252c29922f08457b96d1ce10df0",
+      "startInConvertedTake": 2784,
+      "offset": 362720,
+      "frames": 8352
+    },
+    "dish1": {
+      "library": "laboratory",
+      "file": "dishes_01.ogg",
+      "sourceSHA256": "9c37a0fd53d0e0c6349df181973a4c7deab40fc37c27e291dfc54830faa1e42c",
+      "startInConvertedTake": 768,
+      "offset": 371072,
+      "frames": 14112
+    },
+    "dish2": {
+      "library": "laboratory",
+      "file": "dishes_02.ogg",
+      "sourceSHA256": "e78a817166e589e437b4a0e43d1fe382f290e1dafe8893921192bb8423f58346",
+      "startInConvertedTake": 1248,
+      "offset": 385184,
+      "frames": 7584
+    },
+    "dish3": {
+      "library": "laboratory",
+      "file": "dishes_04.ogg",
+      "sourceSHA256": "d8513896043521f0cecdc624028de7bb56205390cd2e003a2814b01f4dea53fe",
+      "startInConvertedTake": 3168,
+      "offset": 392768,
+      "frames": 7392
+    },
+    "bell": {
+      "library": "laboratory",
+      "file": "bell_01.ogg",
+      "sourceSHA256": "b29cf8f3885eb2a266a16455227288dd3e004ea0414d2823b1a8677915f862d1",
+      "startInConvertedTake": 288,
+      "offset": 400160,
+      "frames": 18432
+    },
+    "glass": {
+      "library": "laboratory",
+      "file": "glass_04.ogg",
+      "sourceSHA256": "4bd640a2bd50919f78076b4f204a63dabf76915e74e9e6e8457444a40fee737f",
+      "startInConvertedTake": 2976,
+      "offset": 418592,
+      "frames": 7680
+    },
+    "door": {
+      "library": "laboratory",
+      "file": "door_close_03.ogg",
+      "sourceSHA256": "36f3e2337d7e606c431049f12704f42b9f2582a5b9149b7f682fcd2ee42fe4b4",
+      "startInConvertedTake": 576,
+      "offset": 426272,
+      "frames": 7872
+    },
+    "gong": {
+      "library": "laboratory",
+      "file": "gong_02.ogg",
+      "sourceSHA256": "eb53bd74d92ed2422568ed5770615b177b0a4d281f55959e6aa263d756412524",
+      "startInConvertedTake": 480,
+      "offset": 434144,
+      "frames": 15456
+    },
+    "plop": {
+      "library": "laboratory",
+      "file": "plop_01.ogg",
+      "sourceSHA256": "bd996051cd5de630329ba4b026d52e9452e34a54c40e87e3fbdede68c88ec185",
+      "startInConvertedTake": 288,
+      "offset": 449600,
+      "frames": 864
+    },
+    "spring": {
+      "library": "laboratory",
+      "file": "spring_04.ogg",
+      "sourceSHA256": "48f679060be3538232d2d18d45c0b38285fffd07b8e21ebc6896d42aa9b53327",
+      "startInConvertedTake": 960,
+      "offset": 450464,
+      "frames": 6528
+    },
+    "spring2": {
+      "library": "laboratory",
+      "file": "spring_06.ogg",
+      "sourceSHA256": "a881b4d439c591a9b7478ce0929325ac93add608f75e11ec9f1aa5934469ee01",
+      "startInConvertedTake": 1248,
+      "offset": 456992,
+      "frames": 9408
+    },
+    "splash": {
+      "library": "laboratory",
+      "file": "splash_01.ogg",
+      "sourceSHA256": "8d48e8da680fbdfd3c885aa2f69d8e83ad16717bae43d178861d7af08d142849",
+      "startInConvertedTake": 0,
+      "offset": 466400,
+      "frames": 16512
+    },
+    "spray": {
+      "library": "laboratory",
+      "file": "splash_02.ogg",
+      "sourceSHA256": "e515b7da00b2a268263824dbea9b7bc0c2e972fbd189fe3c02576d2e29af3aa5",
+      "startInConvertedTake": 192,
+      "offset": 482912,
+      "frames": 17664
+    },
+    "paper": {
+      "library": "laboratory",
+      "file": "paper_02.ogg",
+      "sourceSHA256": "4d0c68b367bd3fbdf9817e764908e5524b2cad6536eb0911fc74f6ab4f60c50a",
+      "startInConvertedTake": 1440,
+      "offset": 500576,
+      "frames": 15168
+    },
+    "pan": {
+      "library": "laboratory",
+      "file": "pot_01.ogg",
+      "sourceSHA256": "5ceca8a2a860e8c8c0e96f74714b4b4f66a562e76353fdbf62bc94868e797778",
+      "startInConvertedTake": 1056,
+      "offset": 515744,
+      "frames": 5664
+    },
+    "shoe1": {
+      "library": "steps",
+      "file": "sfx100v2_footstep_01.ogg",
+      "sourceSHA256": "007a96c62d6c335df0d292bdc5cf44fef768b7e2f14378759d03673be6be7ec6",
+      "startInConvertedTake": 2592,
+      "offset": 521408,
+      "frames": 4704
+    },
+    "shoe2": {
+      "library": "steps",
+      "file": "sfx100v2_footstep_02.ogg",
+      "sourceSHA256": "8b478a7245bbe358fcddaa5047f8f4e29c8eca52ff79c25d489b5f378747228c",
+      "startInConvertedTake": 2496,
+      "offset": 526112,
+      "frames": 4128
+    },
+    "sole": {
+      "library": "steps",
+      "file": "sfx100v2_footstep_wood_01.ogg",
+      "sourceSHA256": "52465eeb853a8fa3cd9f4e218dc0b28bdcb3bb52da72f5bece5d47cae2523a20",
+      "startInConvertedTake": 768,
+      "offset": 530240,
+      "frames": 5376
+    },
+    "squelch": {
+      "library": "steps",
+      "file": "sfx100v2_footstep_wet_02.ogg",
+      "sourceSHA256": "b2cfbdd75ee970dcb68cc157fec818eda2f5802989b0da684aa67817cb914b52",
+      "startInConvertedTake": 1536,
+      "offset": 535616,
+      "frames": 8928
+    },
+    "air1": {
+      "library": "steps",
+      "file": "sfx100v2_air_01.ogg",
+      "sourceSHA256": "bb292a9fc082557e65199d01abe124459d910519b39c913ecb6c6f2207576d6f",
+      "startInConvertedTake": 96,
+      "offset": 544544,
+      "frames": 54400
+    },
+    "air2": {
+      "library": "steps",
+      "file": "sfx100v2_air_03.ogg",
+      "sourceSHA256": "df32019155c3a8b5fc77244126261695f762ba7018a4fc4c6d9ad201cedeb985",
+      "startInConvertedTake": 480,
+      "offset": 598944,
+      "frames": 6912
+    },
+    "thud": {
+      "library": "steps",
+      "file": "sfx100v2_hit_02.ogg",
+      "sourceSHA256": "f75eaee9a0cea0f99e5d173a924c4ac72c865450c494794f9bfe48315461baea",
+      "startInConvertedTake": 672,
+      "offset": 605856,
+      "frames": 1824
+    },
+    "rumble": {
+      "library": "steps",
+      "file": "sfx100v2_thunder_01.ogg",
+      "sourceSHA256": "8a4f1dee999546b363f989eff92174375eeae7c241dc9beaa0892fb131ef12a9",
+      "startInConvertedTake": 23712,
+      "offset": 607680,
+      "frames": 54400
+    },
+    "bolt": {
+      "library": "steps",
+      "file": "sfx100v2_switch_01.ogg",
+      "sourceSHA256": "fa2c8ebd6361394762e9964698a0be2e31ae62dc91510f81c716c0ef8cf5741d",
+      "startInConvertedTake": 96,
+      "offset": 662080,
+      "frames": 2880
+    },
+    "stream": {
+      "library": "steps",
+      "file": "sfx100v2_loop_water_02.ogg",
+      "sourceSHA256": "32bc3462ebd2376d9b84e8f602969f8c2a475f589adee9804207e19116cda768",
+      "startInConvertedTake": 0,
+      "offset": 664960,
+      "frames": 54400
+    },
+    "gravel": {
+      "library": "steps",
+      "file": "sfx100v2_stones_03.ogg",
+      "sourceSHA256": "94d7e0978fd90621d2d24e8ea33eefbae2933a434bb14c643cc12ea5175cefa9",
+      "startInConvertedTake": 0,
+      "offset": 719360,
+      "frames": 12960
+    },
+    "fabric1": {
+      "library": "house",
+      "file": "Cloth/Cloth_01.wav",
+      "sourceSHA256": "7a2ca69337c8c0524dde4f34aeefbcdc63a8c7528f62fd3e3a6ed98f4c1ff75e",
+      "startInConvertedTake": 9408,
+      "offset": 732320,
+      "frames": 11520
+    },
+    "fabric2": {
+      "library": "house",
+      "file": "Cloth/Cloth_04.wav",
+      "sourceSHA256": "23de90ec4e0ce509f03b8a24a7e855b99af1262827d601f8d11b601d9f343cf2",
+      "startInConvertedTake": 4224,
+      "offset": 743840,
+      "frames": 3840
+    },
+    "swallow": {
+      "library": "house",
+      "file": "Drink/Drink_03.wav",
+      "sourceSHA256": "2d89d0263d070b507470cb1bad7b5e02ad9d5dc9ed85c3c5a209c1810609a7a8",
+      "startInConvertedTake": 1728,
+      "offset": 747680,
+      "frames": 5568
+    }
+  }
+}

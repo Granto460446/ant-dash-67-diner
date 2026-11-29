@@ -1,0 +1,36 @@
+蚁人：“霸”道狂奔
+
+跑酷逻辑借鉴并移植了 Roger Crawfis 的两套 CC0 模板中的计距、失败次数和向前预生成路段队列。
+EndlessRunnerTemplate  https://github.com/crawfis/EndlessRunnerTemplate/tree/7f4936045ade2b5bcd446ba83c9693fefe0a4421
+TempleRun1-NoArt  https://github.com/crawfis/TempleRun1-NoArt/tree/8b4173a05a761bda951c90f6612939ba141f857d
+许可  https://creativecommons.org/publicdomain/zero/1.0/
+本版本的单路曲线、追逐、操作、动画和餐厅事件使用 JavaScript 实现。
+
+小丑底模 The Dark Knight - Joker - 2008，作者 Model Magic，CC0 1.0。
+https://www.printables.com/model/1652170-the-dark-knight-joker-2008
+改动包括加宽身体与衣摆、略微丰满脸颊和下颌，为游戏版本精简网格并添加顶点色。
+
+蚁人造型参考 Masterclip 的 ANT-MAN FIGURE SUPER HIGH RES（CC BY 3.0），游戏中的可动模型为重新搭建的几何。
+https://www.thingiverse.com/thing:1489114
+https://creativecommons.org/licenses/by/3.0/
+
+餐厅失败演出中的讲解石、汪警卫使用游戏内搭建的可动几何。造型参考作品：
+Low Poly Stone Golem，RENDERIA
+https://sketchfab.com/3d-models/low-poly-stone-golem-d9544581b5f9450f820274d46345ca48
+Chase, Paw Patrol，Carvalho3D
+https://cults3d.com/en/3d-model/art/chase-paw-patrol-carvalho3d
+
+Three.js r128 按 MIT 许可分发，见 lib/three-LICENSE.txt。
+灭霸开场由游戏创作者生成并提供。游戏保留原片的画幅、镜头和声音，画面转码为 H.264 以便浏览器播放。
+胖蜘蛛侠 MJ 的体型参考 Chubby Spider-Man Collectible Figure (Standing Version)。游戏中的模型、餐车、动物和动作自行搭建。
+https://cults3d.com/en/3d-model/art/chubby-spider-man-collectible-figure-standing-version-3d-print-stl
+六七餐厅事件参考 MJ 宇宙二创。本作是非商业同人原型。
+
+加载页肠道小知识参考美国国立糖尿病、消化和肾脏疾病研究所（NIDDK）关于膳食纤维、水分、日常活动和水果酸奶点心的资料。
+https://www.niddk.nih.gov/health-information/digestive-diseases/constipation/eating-diet-nutrition
+https://www.niddk.nih.gov/health-information/digestive-diseases/constipation/treatment
+https://www.niddk.nih.gov/health-information/weight-management/keep-active-eat-healthy-feel-great
+
+游戏拟音采用实物录音剪辑、叠加与混音。实录作者、来源和授权见 soundlab/CREDITS-FOLEY.txt。
+
+《小小英雄，开跑！》沿用试听小样的短呼号，原作曲为 Alan Silvestri《The Avengers》。其余段落和跑酷配器为本游戏创作。参考谱与音色资料见 theme/CREDITS-THEME.txt。

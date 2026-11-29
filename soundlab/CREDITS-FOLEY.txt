@@ -1,0 +1,22 @@
+《蚁人：“霸”道狂奔》游戏拟音
+
+本版由实物录音剪辑、叠加和混音而成。各片段原作者及原文件名收录于 foley-sources.json。原录音均以 CC0 1.0 发布。
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Vehicle（Jan Schupke） / Fantasy Accessory SFX Library
+木碗、坚果、木勺和金属勺、软木塞、玻璃小瓶、硬币、钥匙和谷物。
+https://opengameart.org/content/fantasy-accessory-sfx-library
+
+rubberduck / 100 CC0 SFX
+碟子、玻璃、铃、平底锅、弹簧、开关、水花和纸张等物体的录音。
+https://opengameart.org/content/100-cc0-sfx
+
+rubberduck / 100 CC0 SFX 2
+脚步、气流、水流、碎石、碰撞和雷声等素材。
+https://opengameart.org/content/100-cc0-sfx-2
+
+OwlishMedia / 202 More Sound Effects
+在家录制的衣料摩擦与喝水声。
+https://opengameart.org/content/202-more-sound-effects
+
+foley-sources.wav 包含转成 32 kHz 单声道并经过剪裁与低频清理的原始录音片段。design.mjs 负责组合动作、调整音量音色和制作试听。

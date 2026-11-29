@@ -1,0 +1,16 @@
+《小小英雄，开跑！》游戏主题曲
+
+开头铜管和回归段的五次发音取自 Alan Silvestri 为《复仇者联盟》创作的主题，参考 Patrick Roszell 改编、Alfred Music 出版的指挥总谱第 43–45 小节。游戏编曲将这句移调并更改奏法。后续问答旋律、和声发展、节奏、打击乐与尾奏为本次编写。全部声音为重新演奏渲染。原作与出版谱的权利属于各自权利人，公开预览未提供游戏同步授权。
+https://content.alfred.com/catpages/00-51858.pdf
+
+声源为 S. Christian Collins 的 GeneralUser GS。此音色库的作者允许将渲染出的乐器声音用于音乐制作。GeneralUser 的许可仅适用于音色。项目使用的 GeneralUser-GS.sf2 的 SHA-256 为 9575028c7a1f589f5770fccc8cff2734566af40cd26ed836944e9a5152688cfe。
+https://www.schristiancollins.com/generaluser.php
+
+可编辑谱
+theme-full.mid 是 480 PPQ 的标准 Type 1 MIDI，含速度和曲式标记，以及九条乐器声部。approved_intro.py 保留试听版主题。arrange_full.py 写出完整演奏谱，音符长度以四分音符为单位。
+
+本次离线渲染使用 Python 3.12、tinysoundfont 0.3.7、numpy 2.5.5、scipy 1.18.1、soundfile 0.14.0 和带 libmp3lame 的 FFmpeg。安装依赖并准备好 GeneralUser-GS.sf2、FFmpeg 后，在任意目录运行以下命令即可重新生成 WAV、MP3、MIDI 和循环元数据。脚本运行期间无需联网。
+
+python make_full.py "<GeneralUser-GS.sf2 的路径>" "<ffmpeg 的路径>"
+
+下载版 theme-full.mp3 带四小节尾奏。游戏版 theme-game.mp3 的循环区间见 theme-info.json。loopStart 与 loopEnd 的单位为解码后的秒，两端各有 0.1 秒保护区供编码。起播时从 loopStart 进入第一拍。
