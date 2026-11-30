@@ -22,6 +22,7 @@ https://cults3d.com/en/3d-model/art/chase-paw-patrol-carvalho3d
 
 Three.js r128 按 MIT 许可分发，见 lib/three-LICENSE.txt。
 灭霸开场由游戏创作者生成并提供。游戏保留原片的画幅、镜头和声音，画面转码为 H.264 以便浏览器播放。
+贵宾犬、安全帽鸭、草莓塔、盒饭车、饮料车和六七餐厅的六段语音取自游戏创作者提供的视频。
 胖蜘蛛侠 MJ 的体型参考 Chubby Spider-Man Collectible Figure (Standing Version)。游戏中的模型、餐车、动物和动作自行搭建。
 https://cults3d.com/en/3d-model/art/chubby-spider-man-collectible-figure-standing-version-3d-print-stl
 六七餐厅事件参考 MJ 宇宙二创。本作是非商业同人原型。
