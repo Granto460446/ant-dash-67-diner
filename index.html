@@ -659,7 +659,7 @@ body[data-state="dine"] #tutorial-skip {left:max(2cqw,env(safe-area-inset-left))
     }
     nextTip();
     const rotation=setInterval(()=>{if(!document.hidden)nextTip();},6500);
-    const recoveryUrl='media/runner-2fcfe09cf9a3998d.js';
+    const recoveryUrl='media/runner-1f994b42bf0e692b.js';
     let alarm,attempt=0,finishedLoading=false;
     function finished(){
       finishedLoading=true;
@@ -6205,7 +6205,9 @@ function createRunnerTutorial(equipment=false,goldenAtExit=false){
       dyEdge=Math.min(dyEdge,top*halfHeight-eye.y+3*outside);
     }
     screenRight.setFromMatrixColumn(camera.matrixWorld,0);
-    actors.cucumber.position.addScaledVector(screenRight,dxEdge);
+    // Reveal a little more of the settled shoulder without moving its height or its crossing path.
+    const edgeInset=-projection.z*tan*camera.aspect*.06*chaseSide*Math.max(0,1-2*crossing);
+    actors.cucumber.position.addScaledVector(screenRight,dxEdge-edgeInset);
     screenRight.setFromMatrixColumn(camera.matrixWorld,1);
     actors.cucumber.position.addScaledVector(screenRight,dyEdge);
     if(berry&&!tart)tart=createStrawberryTart(T,scene);
