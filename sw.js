@@ -1,5 +1,5 @@
 // Retires the offline version when a returning player next connects.
-// HTML release a844ecb50a1dd4f91fd49144a442f24ac35fc92bd8aae4fcd0b0d99bee1eb833
+// HTML release 09355ff135ec817ca1d718fbb865b668a194f46fc4b3535d3ecd70c09bdf6cdf
 self.addEventListener('install',event=>event.waitUntil(self.skipWaiting()));
 self.addEventListener('activate',event=>{
   event.waitUntil((async()=>{
