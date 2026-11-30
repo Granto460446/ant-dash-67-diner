@@ -35,3 +35,4 @@ https://www.niddk.nih.gov/health-information/weight-management/keep-active-eat-h
 游戏拟音采用实物录音剪辑、叠加与混音。实录作者、来源和授权见 soundlab/CREDITS-FOLEY.txt。
 
 《小小英雄，开跑！》沿用试听小样的短呼号，原作曲为 Alan Silvestri《The Avengers》。其余段落和跑酷配器为本游戏创作。参考谱与音色资料见 theme/CREDITS-THEME.txt。
+第二首跑酷配乐改编自 Katie Sky《Monsters》，根据游戏创作者提供的谱面重新演奏。

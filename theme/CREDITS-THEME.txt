@@ -13,4 +13,6 @@ theme-full.mid 是 480 PPQ 的标准 Type 1 MIDI，含速度和曲式标记，�
 
 python make_full.py "<GeneralUser-GS.sf2 的路径>" "<ffmpeg 的路径>"
 
-下载版 theme-full.mp3 带四小节尾奏。游戏版 theme-game.mp3 的循环区间见 theme-info.json。loopStart 与 loopEnd 的单位为解码后的秒，两端各有 0.1 秒保护区供编码。起播时从 loopStart 进入第一拍。
+游戏轮播的第一首使用 theme-full.mp3，含四小节尾奏。theme-info.json 中的 loopStart 与 loopEnd 记录早期循环版的剪辑点。
+
+第二首取自 Katie Sky《Monsters》，乐谱由游戏创作者提供。跑酷版按谱重新编配与演奏，使用 GeneralUser GS 乐器音色。monsters-full.mid 为八声部编曲，monsters-game.mp3 为完整录音。用 python monsters.py "<GeneralUser-GS.sf2 路径>" "<FFmpeg 路径>" 重建该曲，再运行 python make_mobile_tracks.py "<FFmpeg 路径>" 制作随网页载入的两首轻量录音。
